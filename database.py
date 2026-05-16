@@ -16,3 +16,7 @@ class Database:
     def close(self):
         """关闭数据库连接"""
         print("关闭数据库连接")
+    
+    def get_version(self):
+        """C4分支新增：获取数据库版本"""
+        return "MySQL 8.0"

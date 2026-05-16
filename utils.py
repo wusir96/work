@@ -17,3 +17,7 @@ def validate_input(data):
 def log_message(msg):
     """B2分支新增：记录日志"""
     print(f"[LOG] {msg}")
+
+def parse_data(data):
+    """C4分支新增：解析数据"""
+    return data.split(',')

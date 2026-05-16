@@ -12,7 +12,8 @@ DATABASE = {
 }
 
 # 应用配置
-APP_NAME = "Git实验项目"
-VERSION = "1.0.0"
-BRANCH = "B2"
+APP_NAME = "Git实验项目-C4版本"
+VERSION = "1.2.0"
+BRANCH = "C4"
 DEBUG = True
+LOG_LEVEL = "INFO"
