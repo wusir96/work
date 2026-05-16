@@ -14,3 +14,5 @@ DATABASE = {
 # 应用配置
 APP_NAME = "Git实验项目"
 VERSION = "1.0.0"
+BRANCH = "B2"
+DEBUG = True
