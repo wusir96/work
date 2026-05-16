@@ -10,6 +10,7 @@ def main():
     print("版本：1.0.0")
     print("当前分支：B3")
     print("B3分支的独特功能")
+    print("B3修改：优化性能")
 
 if __name__ == "__main__":
     main()

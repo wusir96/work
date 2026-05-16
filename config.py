@@ -12,6 +12,7 @@ DATABASE = {
 }
 
 # 应用配置
-APP_NAME = "Git实验项目-B3版本"
+APP_NAME = "Git实验项目-B3正式版"
 VERSION = "1.1.0"
 ENVIRONMENT = "production"
+MAX_CONNECTIONS = 100

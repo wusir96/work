@@ -13,3 +13,7 @@ def validate_input(data):
     if not data:
         return False
     return True
+
+def encrypt_data(data):
+    """B3分支新增：加密数据"""
+    return f"encrypted_{data}"

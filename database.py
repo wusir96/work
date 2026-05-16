@@ -21,3 +21,8 @@ class Database:
         """B3分支新增：执行SQL查询"""
         print(f"执行查询: {sql}")
         return []
+    
+    def backup(self):
+        """B3分支新增：数据库备份"""
+        print("备份数据库...")
+        return True
