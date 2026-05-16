@@ -26,3 +26,7 @@ class Database:
         """B3分支新增：数据库备份"""
         print("备份数据库...")
         return True
+    
+    def get_version(self):
+        """C4分支新增：获取数据库版本"""
+        return "MySQL 8.0"
