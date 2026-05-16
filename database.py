@@ -16,3 +16,17 @@ class Database:
     def close(self):
         """关闭数据库连接"""
         print("关闭数据库连接")
+    
+    def execute_query(self, sql):
+        """B3分支新增：执行SQL查询"""
+        print(f"执行查询: {sql}")
+        return []
+    
+    def backup(self):
+        """B3分支新增：数据库备份"""
+        print("备份数据库...")
+        return True
+    
+    def get_version(self):
+        """C4分支新增：获取数据库版本"""
+        return "MySQL 8.0"

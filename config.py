@@ -12,5 +12,10 @@ DATABASE = {
 }
 
 # 应用配置
-APP_NAME = "Git实验项目"
-VERSION = "1.0.0"
+APP_NAME = "Git实验项目-B3合并C4版本"
+VERSION = "1.2.0"
+BRANCH = "B3-merged-C4"
+ENVIRONMENT = "production"
+MAX_CONNECTIONS = 100
+DEBUG = True
+LOG_LEVEL = "INFO"
