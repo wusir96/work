@@ -16,3 +16,8 @@ class Database:
     def close(self):
         """关闭数据库连接"""
         print("关闭数据库连接")
+    
+    def execute_query(self, sql):
+        """B3分支新增：执行SQL查询"""
+        print(f"执行查询: {sql}")
+        return []

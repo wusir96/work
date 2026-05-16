@@ -12,5 +12,6 @@ DATABASE = {
 }
 
 # 应用配置
-APP_NAME = "Git实验项目"
-VERSION = "1.0.0"
+APP_NAME = "Git实验项目-B3版本"
+VERSION = "1.1.0"
+ENVIRONMENT = "production"

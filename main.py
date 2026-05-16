@@ -8,6 +8,8 @@
 def main():
     print("欢迎使用Git分支管理实验项目")
     print("版本：1.0.0")
+    print("当前分支：B3")
+    print("B3分支的独特功能")
 
 if __name__ == "__main__":
     main()
